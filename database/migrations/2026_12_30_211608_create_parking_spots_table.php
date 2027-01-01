@@ -14,7 +14,7 @@ return new class extends Migration {
             $table->id();
             $table->foreignId('parking_zone_id')->constrained()->cascadeOnDelete();
             $table->string('spot_number');
-            $table->string('status');
+            $table->boolean('is_usable')->default(true);
             $table->unique(['parking_zone_id', 'spot_number']);
             $table->timestamps();
         });

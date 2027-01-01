@@ -9,7 +9,7 @@ class ParkingSpot extends Model
 {
     use HasFactory;
 
-    protected $fillable = ['parking_zone_id', 'spot_number', 'status'];
+    protected $fillable = ['parking_zone_id', 'spot_number', 'is_usable'];
 
     public function parkingZone()
     {
