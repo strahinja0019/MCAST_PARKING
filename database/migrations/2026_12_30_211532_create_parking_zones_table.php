@@ -13,7 +13,6 @@ return new class extends Migration {
         Schema::create('parking_zones', function (Blueprint $table) {
             $table->id();
             $table->string('name')->unique();
-            $table->string('slug')->unique();
             $table->string('location_address');
             $table->unsignedInteger('total_spots');
             $table->boolean('is_covered')->default(false);
