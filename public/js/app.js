@@ -1,5 +1,5 @@
-document.querySelectorAll('.btn-delete').forEach((button) => {
-    button.addEventListener('click', function(event) {
+document.querySelectorAll('.to-delete').forEach((button) => {
+    button.addEventListener('click', function (event) {
         event.preventDefault()
         if (confirm("Are you sure?")) {
             let action = this.getAttribute('href')
